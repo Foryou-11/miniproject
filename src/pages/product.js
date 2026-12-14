@@ -64,6 +64,10 @@ export function productpage() {
       </a>
     </div>
   </div>
+  
+  <a href="/" class="mt-6 inline-block rounded bg-yellow-100 px-4 py-2 text-sm font-medium text-yellow-950 hover:bg-yellow-200">
+    กลับหน้าแรก
+  </a>
 </div>
 `
 }
